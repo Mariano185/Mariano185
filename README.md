@@ -14,8 +14,9 @@ Desarrollador full-stack de Córdoba, Argentina. Estudio Ingeniería en Informá
 
 <img src="./stack.svg" alt="Lenguajes: TypeScript, JavaScript, Python. Backend: Node.js, Fastify, Express, Prisma, BullMQ. Frontend: React, Vite, Tailwind CSS, TanStack Query, Streamlit. Datos: PostgreSQL, SQL Server, Redis, SQLite. Infraestructura: Docker, Linux, GitHub Actions, Cloudflare Tunnel. Testing: Vitest, Testcontainers, Cypress, Postman." width="100%">
 
+
+
+La mayor parte de mi código está en repositorios privados: si querés ver cómo trabajo, escribime y te muestro.
+
 ### Hablemos
-
-Busco un puesto de desarrollo full-stack, en Córdoba o remoto. La mayor parte de mi código está en repositorios privados: si querés ver cómo trabajo, escribime y te muestro.
-
 **[LinkedIn → mariano-gordillo](https://www.linkedin.com/in/mariano-gordillo)**
