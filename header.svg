@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="Mariano Gordillo, desarrollador full-stack">
+<style>.p{stroke-dasharray:5 215;stroke-dashoffset:220;animation:m 4s linear infinite}.b{animation-delay:1.3s}.c{animation-delay:2.4s}.r{animation:k 4s ease-in-out infinite}@keyframes m{to{stroke-dashoffset:0}}@keyframes k{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.p,.r{animation:none}}</style>
+<rect width="960" height="240" rx="14" fill="#0d1420"/>
+<g fill="none" stroke="#263a52" stroke-width="2"><path d="M620 62H690C725 62 725 120 760 120H790"/><path d="M620 120H790"/><path d="M620 178H690C725 178 725 120 760 120H790"/><path d="M790 120C840 120 840 72 885 72H920"/><path d="M790 120C840 120 840 168 885 168H920"/></g>
+<g fill="none" stroke="#5fd0a8" stroke-width="3" stroke-linecap="round"><path class="p a" d="M620 62H690C725 62 725 120 760 120H790"/><path class="p b" d="M620 120H790"/><path class="p c" d="M620 178H690C725 178 725 120 760 120H790"/><path class="p b" d="M790 120C840 120 840 72 885 72H920"/><path class="p a" d="M790 120C840 120 840 168 885 168H920"/></g>
+<g fill="#0d1420" stroke="#4a6785" stroke-width="2"><circle cx="620" cy="62" r="8"/><circle cx="620" cy="120" r="8"/><circle cx="620" cy="178" r="8"/><circle cx="920" cy="72" r="8"/><circle cx="920" cy="168" r="8"/></g>
+<circle class="r" cx="790" cy="120" r="32" fill="none" stroke="#5fd0a8" stroke-width="1.5"/><circle cx="790" cy="120" r="23" fill="#0d1420" stroke="#5fd0a8" stroke-width="3"/><circle cx="790" cy="120" r="7" fill="#5fd0a8"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif"><text x="48" y="104" font-size="46" font-weight="700" letter-spacing="-1" fill="#eef3f8">Mariano Gordillo</text>
+<text x="48" y="146" font-size="25" font-weight="600" fill="#5fd0a8">Desarrollador full-stack</text>
+<text x="48" y="182" font-size="18" fill="#a9b8c9">Web, automatización y algo de hardware</text></g></svg>
