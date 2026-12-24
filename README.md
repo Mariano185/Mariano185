@@ -1,16 +1,21 @@
-## Hi there 👋
+<img src="./header.svg" alt="Mariano Gordillo, desarrollador full-stack: web, automatización y algo de hardware" width="100%">
 
-<!--
-**Mariano185/Mariano185** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hola, soy Mariano 👋
 
-Here are some ideas to get you started:
+Desarrollador full-stack de Córdoba, Argentina. Estudio Ingeniería en Informática en la Universidad Blas Pascal y armo mis proyectos de punta a punta: base de datos, API, interfaz y deploy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 **Ahora:** Turnia, una plataforma de mensajería por WhatsApp para centros médicos. Está en desarrollo y el código es privado
+- 🛠️ **Web:** aplicaciones con TypeScript, React y Node.js
+- 💬 **Automatización:** integraciones y bots para WhatsApp y Twitch
+- 🔌 **Hardware:** firmware para ESP32 en C++
+- 🧪 **Antes:** QA Tester y después desarrollador en KIUVI Software Quality
+
+### Con qué trabajo
+
+<img src="./stack.svg" alt="Lenguajes: TypeScript, JavaScript, Python. Backend: Node.js, Fastify, Express, Prisma, BullMQ. Frontend: React, Vite, Tailwind CSS, TanStack Query, Streamlit. Datos: PostgreSQL, SQL Server, Redis, SQLite. Infraestructura: Docker, Linux, GitHub Actions, Cloudflare Tunnel. Testing: Vitest, Testcontainers, Cypress, Postman." width="100%">
+
+### Hablemos
+
+Busco un puesto de desarrollo full-stack, en Córdoba o remoto. La mayor parte de mi código está en repositorios privados: si querés ver cómo trabajo, escribime y te muestro.
+
+**[LinkedIn → mariano-gordillo](https://www.linkedin.com/in/mariano-gordillo)**
